@@ -1,7 +1,7 @@
 # Skills
 
 A small, curated library of Claude Code skills for **coding, planning and UI work**.
-18 skills. Every one earned its place on quality gained per token spent, and no two do the same job.
+22 skills. Every one earned its place on quality gained per token spent, and no two do the same job.
 
 This repo is a **library, not a project**. Do not open Claude Code in it expecting the skills to be active.
 You copy only the skills a project needs into that project (see [Import](#import-into-a-project)).
@@ -11,7 +11,7 @@ You copy only the skills a project needs into that project (see [Import](#import
 ## Why it is small
 
 - Every installed skill puts its description in context at the start of every session (roughly 100 tokens each).
-  All 18 here cost about 1.7k tokens combined (estimate). Importing only what a project needs costs less.
+  All 22 here cost about 1.7k tokens combined (estimate). Importing only what a project needs costs less.
 - On a Claude Pro plan the 5-hour window is mostly spent re-reading context, so fewer, sharper skills beat more skills.
 - Skills that run many subagents, generate huge outputs, or duplicate another skill were left out on purpose.
 
@@ -52,6 +52,14 @@ You copy only the skills a project needs into that project (see [Import](#import
 | `break-ui` | Feeds worst-case data to a component and reports what breaks | Before shipping any data-driven UI |
 | `pick-ui-library` | Picks a library for a frontend task from a curated list (manual-invoke) | Choosing charts, drag and drop, toasts, state, etc. |
 | `mobile-native` | CSS/meta fixes that make a web app feel native on phones | Mobile web, PWAs, full-screen layouts |
+| `design-taste-frontend` | Anti-slop frontend rules for professional, plain-styled sites | Company or product sites that must not look AI-made |
+| `install-anti-slop` | Installs and configures the anti-slop Oxlint plugins | Adding lint rules that catch generic UI code |
+
+### 5. Writing and creative choices
+| Skill | What it does | Use when |
+|---|---|---|
+| `antialgorithm` | Spots the first, average pick and moves off it with a reason (seed scripts included) | Names, copy, visual style, concepts left open to the model |
+| `pfd` | Design, marketing and copy guidance | Copywriting, marketing pages, communication |
 
 ---
 
